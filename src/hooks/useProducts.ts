@@ -6,7 +6,10 @@ import { Product } from "../types/product";
 export const useProducts = () => {
   const data = useStaticQuery<Queries.UseProductsQuery>(graphql`
   query UseProducts {
-    allMdx(sort: { frontmatter: { date: DESC } }) {
+   allMdx(
+      sort: {frontmatter: {date: DESC}}
+      filter: {fields: {collections: {eq: "products"}}}
+    ) {
       nodes {
         frontmatter {
           buyUrl
@@ -19,12 +22,12 @@ export const useProducts = () => {
           stock
           tags
           images {
-            alt
             src {
-                childImageSharp {
+              childImageSharp {
                 gatsbyImageData(formats: AUTO, width: 600)
               }
             }
+            alt
           }
         }
       }
