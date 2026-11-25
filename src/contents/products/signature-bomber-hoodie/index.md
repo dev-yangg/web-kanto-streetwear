@@ -1,7 +1,7 @@
 ---
 slug: signature-bomber-hoodie
 name: Signature Bomber Hoodie
-date: "2026-11-22"
+date: "2026-11-18"
 stock: 10
 buyUrl: https://example.com/signature-bomber-hoodie
 images:

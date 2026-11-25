@@ -1,7 +1,7 @@
 ---
 slug: graphic-tee
 name: Graphic Tee
-date: "2026-11-20"
+date: "2026-11-22"
 stock: 35
 buyUrl: https://example.com/graphic-tee
 images:

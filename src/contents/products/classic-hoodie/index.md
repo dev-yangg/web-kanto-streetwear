@@ -1,8 +1,8 @@
 ---
 slug: classic-hoodie
 name: Classic Hoodie
-date: "2026-11-22"
-stock: 0
+date: "2026-11-23"
+stock: 10
 buyUrl: https://example.com/classic-hoodie
 images:
   - src: ./classic-hoodie.webp

@@ -1,8 +1,8 @@
 ---
 slug: utility-cargo-pants
 name: Utility Cargo Pants
-date: "2026-11-22"
-stock: 35
+date: "2026-11-21"
+stock: 0
 buyUrl: https://example.com/utility-cargo-pants
 images:
   - src: ./utility-cargo-pants.webp
