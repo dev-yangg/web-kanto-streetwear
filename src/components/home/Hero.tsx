@@ -1,6 +1,6 @@
 import { StaticImage } from "gatsby-plugin-image";
 import React, { useRef } from "react";
-import RightArrowCTA from "../RightArrowCTA";
+import UpRightArrowCTA from "../UpRightArrowCTA";
 import { gsap, useGSAP, SplitText } from "../../lib/gsap/config";
 import { fadeUp, revealSplitText, prepSplit } from "../../lib/gsap/animation";
 
@@ -59,7 +59,7 @@ export default function Hero() {
             BUILT FOR THE CITY
           </h1>
           <div data-animated="cta" className="invisible">
-            <RightArrowCTA
+            <UpRightArrowCTA
               path="/"
               label="VIEW THE DROP"
               className="bg-accent pl-7 pr-5 py-4 font-bold text-tiny hover:-translate-y-0.5 hover:translate-x-0.75 transition-transform duration-75 ease-in-sine group"
