@@ -13,6 +13,7 @@ const config: GatsbyConfig = {
     "gatsby-plugin-postcss",
     "gatsby-plugin-image",
     "gatsby-plugin-sitemap",
+    "gatsby-transformer-yaml",
     {
       resolve: "gatsby-plugin-manifest",
       options: {
@@ -48,6 +49,13 @@ const config: GatsbyConfig = {
       options: {
         name: "products",
         path: "./src/contents/products",
+      },
+    },
+    {
+      resolve: "gatsby-source-filesystem",
+      options: {
+        name: "lookbook",
+        path: "./src/contents/lookbook-showcase",
       },
     },
   ],
