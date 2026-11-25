@@ -1,28 +1,17 @@
 import { Link } from "gatsby";
-import { ArrowUpRight } from "lucide-react";
+import { ArrowRight } from "lucide-react";
 import React from "react";
-import { cn } from "../lib/tw-merge-config";
-
 interface Props {
-  path: string;
-  label: string;
-  className?: string;
-  labelClassName?: string;
-  iconClassName?: string;
+  to: string;
+  ctaLabel: string;
 }
-export default function RightArrowCTA({
-  path,
-  label,
-  className,
-  labelClassName,
-  iconClassName,
-}: Props) {
+export default function RightArrowCTA({ to, ctaLabel }: Props) {
   return (
-    <Link to={path} className={cn("inline-flex items-center", className)}>
-      <span className={cn("", labelClassName)}>{label}</span>
-      <ArrowUpRight
-        className={cn("size-[1.5em] stroke-2 ml-2", iconClassName)}
-      />
+    <Link to={to} className="flex gap-x-1 items-center text-small group">
+      <span className="group-hover:translate-x-0.5 transition-transform duration-100 ease-in-out">
+        {ctaLabel}
+      </span>{" "}
+      <ArrowRight className="size-[1.15em] group-hover:translate-x-1 transition-transform duration-150 ease-in-out" />
     </Link>
   );
 }
