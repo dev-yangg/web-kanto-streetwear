@@ -1,5 +1,5 @@
 import { Link } from "gatsby";
-import { ArrowUpRight } from "lucide-react";
+import { LuArrowUpRight } from "react-icons/lu";
 import React from "react";
 import { cn } from "../lib/tw-merge-config";
 
@@ -20,9 +20,7 @@ export default function UpRightArrowCTA({
   return (
     <Link to={path} className={cn("inline-flex items-center", className)}>
       <span className={cn("", labelClassName)}>{label}</span>
-      <ArrowUpRight
-        className={cn("size-[1.5em] stroke-2 ml-2", iconClassName)}
-      />
+      <LuArrowUpRight className={cn("size-[1.5em] ml-2", iconClassName)} />
     </Link>
   );
 }
