@@ -48,7 +48,7 @@ export default function AppFooter() {
                 id="email"
                 type="email"
                 placeholder="Your email address"
-                className="border border-subtle/55 focus-within:border-subtle flex-2 p-3"
+                className="max-w-full border border-subtle/55 focus-within:border-subtle flex-2 p-3"
               />
               <RightArrowCTA
                 isButton
