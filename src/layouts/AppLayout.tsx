@@ -2,6 +2,7 @@ import React, { ReactNode, useEffect, useRef } from "react";
 import { ReactLenis, useLenis, type LenisRef } from "lenis/react";
 import { gsap, ScrollTrigger } from "../lib/gsap/config";
 import AppHeader from "../components/AppHeader";
+import AppFooter from "../components/AppFooter";
 
 export default function AppLayout({ children }: { children: ReactNode }) {
   const lenisRef = useRef<LenisRef>(null);
@@ -22,6 +23,7 @@ export default function AppLayout({ children }: { children: ReactNode }) {
       <ReactLenis root options={{ autoRaf: false }} ref={lenisRef} />
       <AppHeader />
       {children}
+      <AppFooter />
     </>
   );
 }
