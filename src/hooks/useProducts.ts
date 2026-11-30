@@ -7,13 +7,21 @@ export const useProducts = () => {
   const data = useStaticQuery<Queries.UseProductsQuery>(graphql`
   query UseProducts {
    allMdx(
-      sort: {frontmatter: {date: DESC}}
-      filter: {fields: {collections: {eq: "products"}}}
+    sort: {frontmatter: {date: DESC}}
+    filter: {fields: {collections: {eq: "products"}}}
     ) {
       nodes {
         frontmatter {
           buyUrl
           date
+          images {
+            alt
+            src {
+              childImageSharp {
+                gatsbyImageData(formats: AUTO, width: 600)
+              }
+            }
+          }
           name
           seo {
             description
@@ -21,14 +29,6 @@ export const useProducts = () => {
           slug
           stock
           tags
-          images {
-            src {
-              childImageSharp {
-                gatsbyImageData(formats: AUTO, width: 600)
-              }
-            }
-            alt
-          }
         }
       }
     }
