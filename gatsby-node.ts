@@ -1,7 +1,5 @@
 import type { GatsbyNode } from "gatsby";
 
-console.log("[gatsby-node] loaded");
-
 export const onCreateNode: GatsbyNode["onCreateNode"] = ({
   node,
   actions,
