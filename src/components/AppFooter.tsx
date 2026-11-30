@@ -31,16 +31,16 @@ export default function AppFooter() {
   return (
     <footer className="bg-foreground text-background py-8">
       <section className="content-boundary grid grid-cols-1 md:grid-cols-4 lg:grid-cols-6 mb-6 md:py-6">
-        <h2 className="uppercase font- text-center md:text-left text-heading-2 leading-none font-m-plus font-bold md:w-[min(300px,100%)] md:col-span-2">
+        <h2 className="uppercase text-heading-2 leading-none font-m-plus font-bold md:w-[min(300px,100%)] md:col-span-2">
           Stay in the loop
         </h2>
         <div className="md:col-span-2 lg:col-span-4 md:col-start-3 py-4 md:py-0">
-          <div className="flex flex-col gap-y-3 w-[min(450px,100%)] mx-auto lg:mr-0 lg:ml-14">
-            <p className="text-subtle font-light uppercase text-center md:text-left text-balance md:text-wrap">
+          <div className="flex flex-col gap-y-3 w-[min(450px,100%)] md:mx-auto lg:mr-0 lg:ml-14">
+            <p className="text-subtle font-light uppercase text-balance md:text-wrap">
               Get the latest drops, stories, and updates.
             </p>
 
-            <form className="flex flex-wrap gap-3 justify-center md:justify-end">
+            <form className="flex flex-wrap gap-3 justify-end">
               <label htmlFor="email" className="sr-only">
                 Email address
               </label>
@@ -48,7 +48,7 @@ export default function AppFooter() {
                 id="email"
                 type="email"
                 placeholder="Your email address"
-                className="max-w-full border border-subtle/55 focus-within:border-subtle flex-2 p-3"
+                className="shrink border border-subtle/55 focus-within:border-subtle flex-2 p-3"
               />
               <RightArrowCTA
                 isButton
@@ -65,28 +65,29 @@ export default function AppFooter() {
       <div aria-hidden="true" className="w-full h-px bg-subtle/25"></div>
 
       {/* Sub Footer */}
-      <div className="mt-8 content-boundary flex flex-col md:flex-row gap-x-4 items-center">
-        <div>
+      <div className="mt-8 content-boundary flex flex-row flex-wrap gap-y-4 gap-x-8 md:items-center justify-between">
+        <div className="flex flex-col md:flex-row md:items-center gap-y-3">
           <Link to="/" className="inline-block">
             <AppLogo className="text-foreground-inverse" />
           </Link>
+          <nav aria-label="Social media" className="md:mx-14">
+            <ul className="flex items-center gap-3 px-px md:px-0">
+              {socials.map(({ label, href, icon: Icon }) => (
+                <li key={label}>
+                  <a
+                    href={href}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-block uppercase text-small">
+                    {label}
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </nav>
         </div>
-        <nav aria-label="Social media" className="md:mx-14">
-          <ul className="flex items-center gap-3">
-            {socials.map(({ label, href, icon: Icon }) => (
-              <li key={label}>
-                <a
-                  href={href}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-block uppercase text-small">
-                  {label}
-                </a>
-              </li>
-            ))}
-          </ul>
-        </nav>
-        <small className="text-small md:ml-auto">
+
+        <small className="text-small max-md:self-end">
           © 2025 KANTŌ. All rights reserved.
         </small>
       </div>
