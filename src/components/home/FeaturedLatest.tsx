@@ -1,7 +1,6 @@
 import React, { useEffect, useState } from "react";
 import { useProducts } from "../../hooks/useProducts";
 import { Link } from "gatsby";
-import { ArrowRight } from "lucide-react";
 import { Product } from "../../types/product";
 import FeaturedCard from "./FeaturedCard";
 import RightArrowCTA from "../RightArrowCTA";
@@ -12,7 +11,7 @@ export default function FeaturedLatest() {
   const latest = useProducts().slice(0, LIMIT);
 
   return (
-    <section className="py-14">
+    <section className="section-block-padding">
       <div className="content-boundary">
         <header className="flex items-center justify-between mb-3">
           <h2 className="uppercase font-semibold tracking-tighter text-small">

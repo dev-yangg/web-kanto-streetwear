@@ -58,7 +58,7 @@ export default function LookbookShowcase() {
   );
 
   return (
-    <section ref={container} className="py-14 bg-surface">
+    <section ref={container} className="section-block-padding bg-surface">
       <div className="content-boundary grid grid-cols-1 lg:grid-cols-4 lg:gap-x-8 lg:gap-y-0 grid-rows-[auto_auto]">
         <header className="flex flex-col lg:gap-y-3">
           <div>

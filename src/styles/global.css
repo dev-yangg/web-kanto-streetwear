@@ -131,3 +131,7 @@
     var(--spacing-max-boundary)
     minmax(0, 1fr);
 }
+
+@utility section-block-padding {
+  @apply py-8 md:py-14;
+}
