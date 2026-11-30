@@ -4,7 +4,7 @@ import React from "react";
 import { cn } from "../lib/tw-merge-config";
 
 type Props = { ctaLabel: string; className?: string } & (
-  | { isButton?: false; to: string; onClick?: never; buttonType: never }
+  | { isButton?: false; to: string; onClick?: never; buttonType?: never }
   | {
       isButton: true;
       buttonType?: "button" | "submit";
