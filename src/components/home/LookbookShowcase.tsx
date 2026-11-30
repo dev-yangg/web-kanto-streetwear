@@ -89,7 +89,7 @@ export default function LookbookShowcase() {
             );
           })}
         </div>
-        <div className="flex justify-end lg:justify-start">
+        <div className="flex justify-end mt-6 lg:mt-0 lg:justify-start">
           <RightArrowCTA to="/lookbook" ctaLabel="VIEW LOOKBOOK" />
         </div>
       </div>
