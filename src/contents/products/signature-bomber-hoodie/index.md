@@ -5,9 +5,11 @@ date: "2026-11-18"
 stock: 10
 buyUrl: https://example.com/signature-bomber-hoodie
 images:
-  - src: ./signature-bomber-hoodie.webp
+  - id: signature-bomber-hoodie-1
+    src: ./signature-bomber-hoodie.webp
     alt: Person in a black beanie and hooded jacket leaning on concrete
-  - src: ./signature-bomber-hoodie-dusk-skyline.webp
+  - id: signature-bomber-hoodie-2
+    src: ./signature-bomber-hoodie-dusk-skyline.webp
     alt: Man in beanie and hooded jacket against dusk skyline
 tags: [hoodie, essentials]
 seo:
