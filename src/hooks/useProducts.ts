@@ -15,6 +15,7 @@ export const useProducts = () => {
           buyUrl
           date
           images {
+            id
             alt
             src {
               childImageSharp {
