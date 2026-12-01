@@ -7,12 +7,13 @@ import { useProducts } from "../../hooks/useProducts";
 
 export default function Hero() {
   const heroSection = useRef<HTMLElement | null>(null);
-  const heroImage = useProducts().find(
-    (p) => p.slug === "signature-bomber-jacket",
-  )?.images[0];
+  const HERO_PRODUCT = "signature-bomber-jacket";
 
-  if (!heroImage || heroImage === undefined) {
-    throw new Error("Hero image source is null");
+  const heroImage = useProducts().find((p) => p.slug === HERO_PRODUCT)
+    ?.images[0];
+
+  if (!heroImage) {
+    throw new Error(`Hero image not found for product "${HERO_PRODUCT}"`);
   }
 
   useGSAP(
