@@ -45,7 +45,7 @@ export default function Hero() {
         loading="eager"
         placeholder="blurred"
         quality={90}
-        className="w-full h-full col-start-1 xl:col-start-2 col-end-4 xl:col-end-3 row-start-1 -z-10"
+        className="w-above-content-boundary h-auto mx-auto col-start-1 xl:col-start-2 col-end-4 xl:col-end-3 row-start-1 -z-10"
         imgClassName="object-[60%_50%] md:object-cover"
       />
       <div className="self-center row-start-1 col-start-1 md:col-start-2 md:col-end-3 grid content-boundary grid-cols-1 md:grid-cols-2">

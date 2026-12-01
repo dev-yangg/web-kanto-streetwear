@@ -43,6 +43,11 @@
     1440px,
     100% - var(--boundary-padding)
   );
+  --spacing-above-content-boundary: min(1500px, 100%);
+  --spacing-above-content-boundary-padded: min(
+    1500px,
+    100% - var(--boundary-padding)
+  );
   --spacing-max-boundary: min(1920px, 100%);
   --spacing-max-boundary-padded: min(1920px, 100% - var(--boundary-padding));
 
@@ -76,6 +81,9 @@
 
 @utility content-boundary {
   @apply w-content-boundary-padded mx-auto;
+}
+@utility above-content-boundary {
+  @apply w-above-content-boundary-padded mx-auto;
 }
 
 /* Logo Animation */
