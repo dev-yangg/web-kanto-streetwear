@@ -9,7 +9,6 @@ export const useMediaImages = () => {
           images {
             id
             alt
-            tags
             src {
               childImageSharp {
                 gatsbyImageData
@@ -32,7 +31,6 @@ export const useMediaImages = () => {
             {
               id: img.id,
               alt: img.alt ?? "",
-              tags: (img.tags ?? []).filter((t): t is string => !!t),
               image: gatsbyImage,
             },
           ];
