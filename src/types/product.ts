@@ -1,4 +1,5 @@
 import { IGatsbyImageData } from "gatsby-plugin-image";
+import { SiteImage } from "./image";
 
 export type Product = {
   slug: string;
@@ -7,6 +8,6 @@ export type Product = {
   stock: number;
   tags: string[];
   buyUrl: string;
-  images: { id: string; image: IGatsbyImageData; alt: string }[];
+  images: SiteImage[];
   description: string;
 };
