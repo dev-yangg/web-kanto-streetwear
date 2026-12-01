@@ -1,11 +1,19 @@
-import { StaticImage } from "gatsby-plugin-image";
+import { GatsbyImage, StaticImage } from "gatsby-plugin-image";
 import React, { useRef } from "react";
 import UpRightArrowCTA from "../UpRightArrowCTA";
 import { gsap, useGSAP, SplitText } from "../../lib/gsap/config";
 import { fadeUp, revealSplitText, prepSplit } from "../../lib/gsap/animation";
+import { useProducts } from "../../hooks/useProducts";
 
 export default function Hero() {
   const heroSection = useRef<HTMLElement | null>(null);
+  const heroImage = useProducts().find(
+    (p) => p.slug === "signature-bomber-jacket",
+  )?.images[0];
+
+  if (!heroImage || heroImage === undefined) {
+    throw new Error("Hero image source is null");
+  }
 
   useGSAP(
     () => {
@@ -39,12 +47,10 @@ export default function Hero() {
     <section
       ref={heroSection}
       className="grid grid-cols-1 md:bleed-grid-max min-h-[88dvh] lg:min-h-[80dvh] isolate">
-      <StaticImage
-        src="../../images/products/signature-bomber-jacket.webp"
-        alt="Signature Bomber Jacket"
+      <GatsbyImage
+        image={heroImage.image}
+        alt={heroImage.alt}
         loading="eager"
-        placeholder="blurred"
-        quality={90}
         className="w-above-content-boundary h-auto mx-auto col-start-1 xl:col-start-2 col-end-4 xl:col-end-3 row-start-1 -z-10"
         imgClassName="object-[60%_50%] md:object-cover"
       />
