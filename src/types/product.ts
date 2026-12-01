@@ -7,6 +7,6 @@ export type Product = {
   stock: number;
   tags: string[];
   buyUrl: string;
-  images: { image: IGatsbyImageData; alt: string }[];
+  images: { id: string; image: IGatsbyImageData; alt: string }[];
   description: string;
 };

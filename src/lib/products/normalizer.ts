@@ -6,7 +6,9 @@ export const normalizeProduct = (node: MdxNode): Product | null => {
   const f = node.frontmatter;
   const images = (f?.images ?? []).flatMap((img) => {
     const data = img?.src?.childImageSharp?.gatsbyImageData;
-    return data && img?.alt ? [{ image: data, alt: img.alt }] : [];
+    return data && img?.alt
+      ? [{ id: img.id ?? "", image: data, alt: img.alt }]
+      : [];
   });
 
   if (!f?.slug || !f.name || !f.date || images.length === 0) {
