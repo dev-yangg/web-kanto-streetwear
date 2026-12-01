@@ -62,6 +62,13 @@ const config: GatsbyConfig = {
     {
       resolve: "gatsby-source-filesystem",
       options: {
+        name: "journals",
+        path: "./src/contents/journals",
+      },
+    },
+    {
+      resolve: "gatsby-source-filesystem",
+      options: {
         name: "lookbook",
         path: "./src/contents/lookbook-showcase",
       },
