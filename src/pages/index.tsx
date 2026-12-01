@@ -4,6 +4,7 @@ import Hero from "../components/home/Hero";
 import BrandStatement from "../components/home/BrandStatement";
 import FeaturedLatest from "../components/home/FeaturedLatest";
 import LookbookShowcase from "../components/home/LookbookShowcase";
+import JournalPreview from "../components/home/JournalPreview";
 
 export default function Homepage() {
   return (
@@ -12,6 +13,7 @@ export default function Homepage() {
       <BrandStatement />
       <FeaturedLatest />
       <LookbookShowcase />
+      <JournalPreview />
     </main>
   );
 }
