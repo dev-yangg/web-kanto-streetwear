@@ -18,7 +18,7 @@ export const useProducts = () => {
             alt
             src {
               childImageSharp {
-                gatsbyImageData(formats: AUTO, width: 600)
+                gatsbyImageData(formats: AUTO, quality: 80, placeholder: BLURRED)
               }
             }
           }
