@@ -6,8 +6,8 @@ stock: 14
 buyUrl: https://example.com/classic-bomber-jacket
 images:
   - src: ./classic-bomber-jacket-back.webp
-    alt: Person in a black beanie and hooded jacket leaning on concrete
+    alt: Person in a black beanie and bomber jacket facing against the camera
 tags: [jacket, essentials]
 seo:
-  description: A black hooded jacket with a relaxed fit and a clean, minimal look
+  description: A black bomber jacket with a relaxed fit and a clean, minimal look
 ---
