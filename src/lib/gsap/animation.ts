@@ -38,9 +38,14 @@ export function revealSplitText(
 }
 
 // SplitText (of gsap) renders divs to contain split text by default. I use spans for the split text so I need to override the inline default behavior of it
+
+const setIfAny = (els: Element[], vars: Vars) => {
+  if (els.length) gsap.set(els, vars);
+};
+
 export function prepSplit(self: SplitText) {
-  gsap.set(self.words, { display: "inline-block" });
-  gsap.set(self.chars, { display: "inline-block" });
-  gsap.set(self.lines, { display: "block" });
-  gsap.set(self.masks, { display: "block" });
+  setIfAny(self.words, { display: "inline-block" });
+  setIfAny(self.chars, { display: "inline-block" });
+  setIfAny(self.lines, { display: "block" });
+  setIfAny(self.masks, { display: "block" });
 }
