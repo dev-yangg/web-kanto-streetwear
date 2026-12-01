@@ -1,0 +1,9 @@
+images:
+  - id: cloth-banner-details
+    src: ./images/cloth-banner-details.webp
+    alt: Close-up of a woven label stitched onto a black garment
+    tags: [detail]
+  - id: convenience-store-group-shot
+    src: ./images/convenience-store-group-shot.webp
+    alt: Group of people in black streetwear outside a convenience store
+    tags: [community]
