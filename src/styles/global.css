@@ -55,6 +55,16 @@
   /* Easing */
   --ease-in-sine: cubic-bezier(0.12, 0, 0.39, 0);
   --ease-swap: cubic-bezier(0.65, 0, 0.35, 1);
+
+  /* --- Z-index scale --- */
+  --z-index-base: 0;
+  --z-index-above: 10;
+  --z-index-overlay: 200;
+  --z-index-modal: 300;
+  --z-index-menu: 400;
+  --z-index-app-header: 500;
+  --z-index-toast: 600;
+  --z-index-lightbox: 700;
 }
 
 @theme inline {
