@@ -1,49 +1,58 @@
-import * as React from "react"
-import { Link, HeadFC, PageProps } from "gatsby"
+import React from "react";
 
-const pageStyles = {
-  color: "#232129",
-  padding: "96px",
-  fontFamily: "-apple-system, Roboto, sans-serif, serif",
-}
-const headingStyles = {
-  marginTop: 0,
-  marginBottom: 64,
-  maxWidth: 320,
-}
+import { HeadFC, Link } from "gatsby";
+import { useImageLookup } from "../hooks/useImageLookup";
+import { GatsbyImage } from "gatsby-plugin-image";
+import RightArrowCTA from "../components/RightArrowCTA";
+import SVG404 from "../components/SVG404";
 
-const paragraphStyles = {
-  marginBottom: 48,
-}
-const codeStyles = {
-  color: "#8A6534",
-  padding: 4,
-  backgroundColor: "#FFF4DB",
-  fontSize: "1.25rem",
-  borderRadius: 4,
-}
+export default function NotFoundPage() {
+  const imageById = useImageLookup();
+  const cover = imageById("kanto-404-background");
 
-const NotFoundPage: React.FC<PageProps> = () => {
   return (
-    <main style={pageStyles}>
-      <h1 style={headingStyles}>Page not found</h1>
-      <p style={paragraphStyles}>
-        Sorry 😔, we couldn’t find what you were looking for.
-        <br />
-        {process.env.NODE_ENV === "development" ? (
-          <>
-            <br />
-            Try creating a page in <code style={codeStyles}>src/pages/</code>.
-            <br />
-          </>
-        ) : null}
-        <br />
-        <Link to="/">Go home</Link>.
-      </p>
+    <main className="relative min-h-dvh text-background grid place-items-center max-lg:place-content-center">
+      <h1 className="sr-only">Page not found</h1>
+      <div aria-hidden="true" className="fixed -z-10 inset-0">
+        <GatsbyImage
+          image={cover.image}
+          alt=""
+          className="h-full w-full"
+          imgClassName="object-cover"
+        />
+      </div>
+      <div className="content-boundary grid grid-cols-1 relative">
+        <SVG404 className="w-[min(500px,100%)] row-start-1" />
+        <div className="flex flex-col max-lg:items-center gap-4 -mt-14 max-lg:text-center">
+          <p className="text-heading-1 min-[480px]:text-heading-display font-m-plus tracking-tight font-extrabold leading-[.85]">
+            WRONG <br />
+            CORNER.
+          </p>
+          <p className="max-lg:text-balance leading-snug">
+            This page isn't on our street. Head back to where the clothes are.
+          </p>
+          <div
+            role="group"
+            className="flex gap-5 flex-wrap w-[min(480px,100%)]">
+            <RightArrowCTA
+              to="/"
+              ctaLabel="back to home"
+              className="uppercase bg-accent text-foreground px-6 py-2 font-bold grow shrink-0 justify-center"
+            />
+            <Link
+              to="/collections"
+              className="grow shrink-0 text-center group relative isolate uppercase px-8 py-2 font-semibold border-2 border-background transition-colors duration-500 hover:text-foreground focus-visible:text-foreground motion-reduce:transition-none">
+              <span
+                aria-hidden="true"
+                className="absolute inset-0 -z-10 bg-background [clip-path:ellipse(75%_0%_at_50%_100%)] transition-[clip-path] duration-500 ease-out group-hover:[clip-path:ellipse(75%_150%_at_50%_100%)] group-focus-visible:[clip-path:ellipse(75%_150%_at_50%_100%)] motion-reduce:transition-none delay-100"
+              />
+              Browse Collections
+            </Link>
+          </div>
+        </div>
+      </div>
     </main>
-  )
+  );
 }
 
-export default NotFoundPage
-
-export const Head: HeadFC = () => <title>Not found</title>
+export const Head: HeadFC = () => <title>Not found</title>;
