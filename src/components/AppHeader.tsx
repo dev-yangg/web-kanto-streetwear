@@ -5,7 +5,7 @@ import AppLogo from "./AppLogo";
 
 export default function AppHeader() {
   return (
-    <header>
+    <header className="z-app-header mix-blend-difference text-white">
       <div className="content-boundary flex items-center justify-between py-4">
         <Link to="/">
           <AppLogo />

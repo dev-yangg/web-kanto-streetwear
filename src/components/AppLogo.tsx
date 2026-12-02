@@ -10,7 +10,7 @@ const strokeClass =
 
 export default function AppLogo({ className }: Props) {
   return (
-    <div className={cn("w-24 p-1 text-foreground", className)}>
+    <div className={cn("w-24 p-1", className)}>
       <svg
         className="logo-reveal w-full h-full fill-none group"
         viewBox="0 0 295 73"

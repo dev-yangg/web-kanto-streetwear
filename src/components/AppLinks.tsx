@@ -19,7 +19,7 @@ const linkStyles = {
     "transition-transform duration-300",
   ].join(" "),
   animatedUnderline: [
-    "py-0.25 after:absolute after:left-0 after:bottom-0 after:w-full after:h-0.5 after:bg-foreground after:scale-x-0 after:origin-bottom-right after:translate-y-0.75 after:transition-transform after:duration-300 hover:after:origin-bottom-left hover:after:scale-x-100 after:rounded-full",
+    "py-0.25 after:absolute after:left-0 after:bottom-0 after:w-full after:h-0.5 after:bg-current after:scale-x-0 after:origin-bottom-right after:translate-y-0.75 after:transition-transform after:duration-300 hover:after:origin-bottom-left hover:after:scale-x-100 after:rounded-full",
   ].join(" "),
 } as const;
 
