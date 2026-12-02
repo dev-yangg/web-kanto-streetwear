@@ -5,3 +5,6 @@ images:
   - id: convenience-store-group-shot
     src: ./images/convenience-store-group-shot.webp
     alt: Group of people in black streetwear outside a convenience store
+  - id: kanto-404-background
+    src: ./images/kanto-404-background.webp
+    alt: Rainy night street with green-lit alley
