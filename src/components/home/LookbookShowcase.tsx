@@ -69,7 +69,7 @@ export default function LookbookShowcase() {
                 LOOKBOOK
               </span>
             </p>
-            <h2 className="invisible text-heading-2 font-m-plus font-bold uppercase tracking-tighter lg:w-min leading-tight my-2 lg:my-4">
+            <h2 className="invisible text-heading-2 font-display font-bold uppercase tracking-tighter lg:w-min leading-tight my-2 lg:my-4">
               The People Wear KANTŌ
             </h2>
           </div>

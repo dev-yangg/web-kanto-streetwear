@@ -27,7 +27,7 @@ export default function JournalPreviewCard({
       </div>
       <div className="py-3">
         <p className="text-tiny uppercase tracking-widest">{category}</p>
-        <h3 className="font-bold font-m-plus tracking-tight uppercase leading-none text-small md:text-regular pr-2">
+        <h3 className="font-bold font-display tracking-tight uppercase leading-none text-small md:text-regular pr-2">
           <Link
             to={`/journal/${slug}`}
             className="after:absolute after:inset-0">

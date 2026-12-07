@@ -94,7 +94,7 @@ export default function BrandStatement() {
           </p>
           <h2
             data-animated="statement"
-            className="invisible font-m-plus text-heading-4 md:text-heading-3 font-extrabold leading-tight">
+            className="invisible font-display text-heading-4 md:text-heading-3 font-extrabold leading-tight">
             KANTŌ IS A SMALL INDEPENDENT STREETWEAR LABEL BUILT BY CREATIVES,
             FOR THE STREETS.
           </h2>

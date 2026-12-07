@@ -141,7 +141,7 @@
   }
 }
 
-@utility font-m-plus {
+@utility font-display {
   font-family: "M PLUS U Variable", var(--font-sans);
   word-spacing: 0.1em;
 }
@@ -161,6 +161,10 @@
 
 @utility section-block-padding {
   @apply py-8 md:py-14;
+}
+
+@utility page-title {
+  @apply text-heading-1 font-bold font-display;
 }
 
 /* Design rule: inner radius = outer radius - padding.

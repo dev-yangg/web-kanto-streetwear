@@ -24,7 +24,7 @@ export default function FeaturedCard({
         imgClassName="object-cover object-top"
       />
       <figcaption className="flex flex-col gap-y-2 mt-3 items-start">
-        <h3 className="text-small font-m-plus font-bold uppercase">{name}</h3>
+        <h3 className="text-small font-display font-bold uppercase">{name}</h3>
         <span
           className={cn(
             "text-tiny px-2 py-1 font-bold",

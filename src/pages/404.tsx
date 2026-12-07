@@ -24,7 +24,7 @@ export default function NotFoundPage() {
       <div className="content-boundary grid grid-cols-1 relative">
         <SVG404 className="w-[min(500px,100%)] row-start-1" />
         <div className="flex flex-col max-lg:items-center gap-4 -mt-14 max-lg:text-center">
-          <p className="text-heading-1 min-[480px]:text-heading-display font-m-plus tracking-tight font-extrabold leading-[.85]">
+          <p className="text-heading-1 min-[480px]:text-heading-display font-display tracking-tight font-extrabold leading-[.85]">
             WRONG <br />
             CORNER.
           </p>

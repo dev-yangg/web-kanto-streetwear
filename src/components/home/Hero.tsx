@@ -62,7 +62,7 @@ export default function Hero() {
               NEW DROP/01
             </span>
           </p>
-          <h1 className="invisible text-background text-heading-1 font-m-plus leading-none font-bold mt-2 mb-8 tracking-tighter w-[min(440px,100%)] md:w-[min(550px,100%)]">
+          <h1 className="invisible text-background text-heading-1 font-display leading-none font-bold mt-2 mb-8 tracking-tighter w-[min(440px,100%)] md:w-[min(550px,100%)]">
             BUILT FOR THE CITY
           </h1>
           <div data-animated="cta" className="invisible">
