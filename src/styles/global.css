@@ -53,6 +53,8 @@
   --spacing-max-boundary: min(1920px, 100%);
   --spacing-max-boundary-padded: min(1920px, 100% - var(--boundary-padding));
 
+  --spacing-app-header-height: 4.5rem;
+
   /* Easing */
   --ease-in-sine: cubic-bezier(0.12, 0, 0.39, 0);
   --ease-swap: cubic-bezier(0.65, 0, 0.35, 1);
