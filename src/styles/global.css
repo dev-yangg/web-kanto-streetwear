@@ -21,10 +21,11 @@
 @theme {
   /* FOnt size */
   --text-heading-display: clamp(6rem, 9vw + 1.5rem, 10rem);
-  --text-heading-1: clamp(4rem, 5vw + 1.5rem, 6rem);
-  --text-heading-2: clamp(2rem, 4vw + 1.5rem, 3rem);
-  --text-heading-3: clamp(1.5rem, 3vw + 1.5rem, 2rem);
-  --text-heading-4: clamp(1.25rem, 2vw + 1.5rem, 1.5rem);
+  --text-heading-1: clamp(4rem, 6vw + 1.5rem, 5rem);
+  --text-heading-2: clamp(3rem, 5vw + 1.5rem, 4rem);
+  --text-heading-3: clamp(2rem, 4vw + 1.5rem, 3rem);
+  --text-heading-4: clamp(1.5rem, 3vw + 1.5rem, 2rem);
+  --text-heading-5: clamp(1.25rem, 2vw + 1.5rem, 1.5rem);
   --text-regular: clamp(0.95rem, 1vw + 0.715rem, 1.125rem);
   --text-small: clamp(0.7125rem, 0.7rem + 0.2vw, 0.915rem);
   --text-tiny: clamp(0.5125rem, 0.6rem + 0.2vw, 0.715rem);
@@ -96,6 +97,10 @@
     font-family: var(--font-sans);
     font-size: var(--text-regular);
   }
+
+  select {
+    cursor: pointer;
+  }
 }
 
 @utility content-boundary {
@@ -164,7 +169,43 @@
 }
 
 @utility page-title {
-  @apply text-heading-1 font-bold font-display;
+  @apply text-heading-2 font-bold font-display tracking-tighter uppercase;
+}
+
+@utility horizontal-line-size {
+  @apply w-full h-px;
+}
+
+@keyframes shimmer {
+  100% {
+    transform: translateX(100%);
+  }
+}
+
+@utility skeleton {
+  position: relative;
+  overflow: hidden;
+  background-color: color-mix(in oklab, currentColor 10%, transparent);
+
+  &::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    transform: translateX(-100%);
+    background-image: linear-gradient(
+      90deg,
+      transparent,
+      color-mix(in oklab, white 55%, transparent),
+      transparent
+    );
+    animation: shimmer 1.5s infinite;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    &::after {
+      animation: none;
+    }
+  }
 }
 
 /* Design rule: inner radius = outer radius - padding.

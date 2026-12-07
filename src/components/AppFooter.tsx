@@ -31,7 +31,7 @@ export default function AppFooter() {
   return (
     <footer className="bg-foreground text-background py-8">
       <section className="content-boundary grid grid-cols-1 md:grid-cols-4 lg:grid-cols-6 mb-6 md:py-6">
-        <h2 className="uppercase text-heading-2 leading-none font-display font-bold md:w-[min(300px,100%)] md:col-span-2">
+        <h2 className="uppercase text-heading-3 leading-none font-display font-bold md:w-[min(300px,100%)] md:col-span-2">
           Stay in the loop
         </h2>
         <div className="md:col-span-2 lg:col-span-4 md:col-start-3 py-4 md:py-0">
