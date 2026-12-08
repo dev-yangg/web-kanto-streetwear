@@ -15,7 +15,7 @@ The design aims to show both meanings at once.
 
 ## Why I'm building it
 
-I'm using this project to relearn **Gatsby 5** properly, including its GraphQL data layer, TypeScript, and MDX-based content. It's a practice build, not a client project.
+I used Gatsby during an internship and wanted to go deeper with **Gatsby 5**, including its GraphQL data layer, TypeScript, and MDX-based content. It's a practice build, not a client project.
 
 ## Tech stack
 
