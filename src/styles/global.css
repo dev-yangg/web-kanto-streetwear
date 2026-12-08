@@ -65,6 +65,14 @@
   --z-index-app-header: 500;
   --z-index-toast: 600;
   --z-index-lightbox: 700;
+
+  /* Breakpoints (below sm) */
+  --breakpoint-2xs: 20rem; /* 320px, small phones */
+  --breakpoint-xs: 30rem; /* 480px, large phones */
+
+  /* Breakpoints (above 2xl) */
+  --breakpoint-3xl: 120rem; /* 1920px, Full HD */
+  --breakpoint-4xl: 160rem; /* 2560px, QHD / 2K */
 }
 
 @theme inline {
