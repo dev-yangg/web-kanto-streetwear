@@ -19,7 +19,7 @@ export default function JournalPreviewCard({
   coverImage,
 }: Props) {
   return (
-    <article className="relative flex flex-col group">
+    <article className="relative flex flex-col group hover:-translate-y-1 transition-transform duration-150 ease-in">
       <div className="overflow-hidden">
         <div className="group-hover:scale-115 transition-transform duration-300 ease-in-out">
           <GatsbyImage image={coverImage.image} alt={coverImage.alt} />
