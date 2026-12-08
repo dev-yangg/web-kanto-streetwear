@@ -47,15 +47,15 @@ export default function Hero() {
   return (
     <section
       ref={heroSection}
-      className="grid grid-cols-1 md:bleed-grid-max min-h-[88dvh] lg:min-h-[80dvh] isolate">
+      className="grid grid-cols-1 min-h-dvh lg:min-h-[90dvh] 3xl:min-h-[80dvh] isolate">
       <GatsbyImage
         image={heroImage.image}
         alt={heroImage.alt}
         loading="eager"
-        className="w-above-content-boundary h-auto mx-auto col-start-1 xl:col-start-2 col-end-4 xl:col-end-3 row-start-1 -z-10"
+        className="w-full h-auto mx-auto col-start-1 row-start-1 -z-10"
         imgClassName="object-[60%_50%] md:object-cover"
       />
-      <div className="self-center row-start-1 col-start-1 md:col-start-2 md:col-end-3 grid content-boundary grid-cols-1 md:grid-cols-2">
+      <div className="self-center row-start-1 col-start-1 grid content-boundary grid-cols-1 md:grid-cols-2">
         <div>
           <p className="inline-block text-accent font-semibold text-small overflow-y-clip">
             <span className="inline-block invisible" data-animated="eyebrow">
