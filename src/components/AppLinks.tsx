@@ -8,6 +8,7 @@ const appLinks = [
   { label: "Stories", path: "/stories" },
   { label: "About", path: "/about" },
   { label: "Stockists", path: "/stockists" },
+  { label: "Contact", path: "/contact" },
   { label: "Shop", path: "/shop" },
 ];
 
@@ -34,20 +35,32 @@ interface Props {
 export default function AppLinks({ className, linkVariants }: Props) {
   return (
     <ul className={cn(className)}>
-      {appLinks.map((link) => (
-        <li key={link.label} className={"group"}>
-          <Link
-            data-label={link.label}
-            to={link.path}
-            className={cn(
-              "relative inline-block",
+      {appLinks.map((link) => {
+        const isShop = link.label.toLowerCase() === "shop";
 
-              linkVariants?.map((variant) => linkStyles[variant]),
-            )}>
-            {link.label}
-          </Link>
-        </li>
-      ))}
+        return (
+          <li key={link.label} className={"group text-small uppercase"}>
+            {isShop ? (
+              <Link
+                to={link.path}
+                className="bg-accent text-foreground font-bold pr-4 pl-3 py-1 rounded-sm italic">
+                {link.label}
+              </Link>
+            ) : (
+              <Link
+                data-label={link.label}
+                to={link.path}
+                className={cn(
+                  "relative inline-block",
+
+                  linkVariants?.map((variant) => linkStyles[variant]),
+                )}>
+                {link.label}
+              </Link>
+            )}
+          </li>
+        );
+      })}
     </ul>
   );
 }
