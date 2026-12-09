@@ -5,6 +5,7 @@ import { useImageLookup } from "../hooks/useImageLookup";
 import { GatsbyImage } from "gatsby-plugin-image";
 import RightArrowCTA from "../components/RightArrowCTA";
 import SVG404 from "../components/SVG404";
+import ClipMaskCTA from "../components/ClipMaskCTA";
 
 export default function NotFoundPage() {
   const imageById = useImageLookup();
@@ -39,15 +40,13 @@ export default function NotFoundPage() {
               ctaLabel="back to home"
               className="uppercase bg-accent text-foreground px-6 py-2 font-bold grow shrink-0 justify-center"
             />
-            <Link
+
+            <ClipMaskCTA
               to="/collections"
-              className="grow shrink-0 text-center group relative isolate uppercase px-8 py-2 font-semibold border-2 border-background transition-colors duration-500 hover:text-foreground focus-visible:text-foreground motion-reduce:transition-none">
-              <span
-                aria-hidden="true"
-                className="absolute inset-0 -z-10 bg-background [clip-path:ellipse(75%_0%_at_50%_100%)] transition-[clip-path] duration-500 ease-out group-hover:[clip-path:ellipse(75%_150%_at_50%_100%)] group-focus-visible:[clip-path:ellipse(75%_150%_at_50%_100%)] motion-reduce:transition-none delay-100"
-              />
-              Browse Collections
-            </Link>
+              label="Browse Collections"
+              className="grow shrink-0 text-center border-2 border-background transition-colors duration-500 hover:text-foreground focus-visible:text-foreground motion-reduce:transition-none"
+              clipStyle="bg-background"
+            />
           </div>
         </div>
       </div>
