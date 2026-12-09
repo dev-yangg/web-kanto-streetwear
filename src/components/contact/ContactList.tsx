@@ -22,7 +22,7 @@ export default function ContactList({ className }: Props) {
           <dd className={detailStyle.value}>
             <a
               href={`mailto:${email}`}
-              className="block hover:italic transition-[font-style_transform_color] duration-150 ease-out hover:translate-x-1.5 origin-left hover:text-accent">
+              className="inline-block hover:italic transition-[font-style_transform_color] duration-150 ease-out hover:translate-x-1.5 origin-left hover:text-accent">
               {email}
             </a>
           </dd>
