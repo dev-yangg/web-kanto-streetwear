@@ -13,9 +13,12 @@ export default function Textarea({
     <div className="input-field grid grid-cols-1 md:grid-cols-2 items-center">
       <label htmlFor={label}>{label}</label>
       <span
-        className={cn("inline-block ml-auto text-tiny", {
-          "text-red-500 font-semibold": count === maxLength,
-        })}>
+        className={cn(
+          "inline-block ml-auto text-tiny row-start-3 mt-2 md:row-start-1 md:mt-0 md:col-start-2",
+          {
+            "text-red-500 font-semibold": count === maxLength,
+          },
+        )}>
         {count} / {maxLength}
       </span>
       <textarea
