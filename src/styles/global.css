@@ -103,6 +103,17 @@
   select {
     cursor: pointer;
   }
+  :is(input, textarea):focus {
+    outline: none;
+    border: none;
+  }
+  textarea {
+    resize: none;
+  }
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
+    cursor: pointer;
+  }
 }
 
 @utility content-boundary {
@@ -235,4 +246,13 @@
 }
 @utility rounded-4xl-inner {
   border-radius: max(0px, calc(var(--radius-4xl) - var(--inner-pad, 0.5rem)));
+}
+
+@utility input-field {
+  .user-input {
+    @apply outline-2 px-1 py-2;
+  }
+  &:has(.user-input) label {
+    @apply mb-1 text-small uppercase;
+  }
 }
