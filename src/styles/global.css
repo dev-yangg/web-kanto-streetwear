@@ -182,11 +182,15 @@
 }
 
 @utility page-title {
-  @apply text-heading-2 font-bold font-display tracking-tighter uppercase;
+  @apply text-heading-2 font-bold font-display tracking-tighter leading-none uppercase;
+}
+
+@utility section-title {
+  @apply font-bold font-display tracking-tighter leading-none uppercase;
 }
 
 @utility horizontal-line-size {
-  @apply w-full h-px;
+  @apply w-full h-[0.025rem];
 }
 
 @keyframes shimmer {
@@ -254,5 +258,32 @@
   }
   &:has(.user-input) label {
     @apply mb-1 text-small uppercase;
+  }
+}
+
+@utility accordion-container {
+  display: grid;
+  grid-template-rows: 0fr;
+  transition: grid-template-rows;
+  @apply duration-175 ease-in-sine;
+
+  .accordion-content {
+    overflow: hidden;
+    visibility: hidden;
+    transition:
+      padding 150ms linear,
+      visibility 0s linear 150ms;
+  }
+
+  &.open {
+    grid-template-rows: 1fr;
+
+    .accordion-content {
+      visibility: visible;
+      transition:
+        padding 150ms linear,
+        visibility 0s linear 0s;
+      @apply py-1;
+    }
   }
 }
