@@ -1,23 +1,14 @@
 import React, { type HTMLInputTypeAttribute } from "react";
-import { cn } from "../../lib/tw-merge-config";
+import { cn } from "../lib/tw-merge-config";
+import type { InputFieldProps } from "../types/common";
 
-export type FieldProps = {
-  label: string;
-  name: string;
-  inputType?: HTMLInputTypeAttribute;
-  isTextarea?: boolean;
-  autoComplete?: string;
-  maxLength?: number;
-  className?: string;
-};
-
-export default function InputField({
+export default function CustomInputField({
   label,
   name,
   inputType = "text",
   autoComplete,
   className,
-}: FieldProps) {
+}: InputFieldProps) {
   return (
     <div className="input-field flex flex-col">
       <label htmlFor={label}>{label}</label>

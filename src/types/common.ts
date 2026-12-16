@@ -1,3 +1,15 @@
+import { HTMLInputTypeAttribute } from "react";
+
+export type InputFieldProps = {
+  label: string;
+  name: string;
+  inputType?: HTMLInputTypeAttribute;
+  isTextarea?: boolean;
+  autoComplete?: string;
+  maxLength?: number;
+  className?: string;
+};
+
 export type Address = {
   street: string;
   district: string;

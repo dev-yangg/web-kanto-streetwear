@@ -1,16 +1,18 @@
 import React from "react";
 import TopicPicker from "./TopicPicker";
-import InputField, { FieldProps } from "./InputField";
+import CustomInputField from "../CustomInputField";
 import FieldGroup from "./FieldGroup";
 import { cn } from "../../lib/tw-merge-config";
-import Textarea from "./Textarea";
+
 import ClipMaskCTA from "../ClipMaskCTA";
+import type { InputFieldProps } from "../../types/common";
+import CustomTextarea from "../CustomTextarea";
 
 interface Props {
   className?: React.ReactNode;
 }
 
-const detailsFields: FieldProps[] = [
+const detailsFields: InputFieldProps[] = [
   {
     label: "Name",
     name: "name",
@@ -38,9 +40,9 @@ export default function Form({ className }: Props) {
         <div className="flex flex-col gap-y-4">
           {detailsFields.map((field) =>
             !field.isTextarea ? (
-              <InputField {...field} />
+              <CustomInputField {...field} />
             ) : (
-              <Textarea {...field} />
+              <CustomTextarea {...field} />
             ),
           )}
         </div>

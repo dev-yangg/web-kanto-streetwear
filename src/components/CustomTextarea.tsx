@@ -1,13 +1,13 @@
 import React, { useState } from "react";
-import { cn } from "../../lib/tw-merge-config";
-import { FieldProps } from "./InputField";
+import { cn } from "../lib/tw-merge-config";
+import type { InputFieldProps } from "../types/common";
 
-export default function Textarea({
+export default function CustomTextarea({
   name,
   label,
   maxLength,
   className,
-}: FieldProps) {
+}: InputFieldProps) {
   const [count, setCount] = useState(0);
   return (
     <div className="input-field grid grid-cols-1 md:grid-cols-2 items-center">
