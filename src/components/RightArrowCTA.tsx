@@ -20,6 +20,7 @@ type ExternalLink = {
 type ButtonCTA = {
   variant: "button";
   buttonType?: "button" | "submit";
+  disabled?: boolean;
   onClick?: () => void;
 };
 
@@ -42,11 +43,12 @@ export default function RightArrowCTA(props: Props) {
 
   // button wrapper component
   if (props.variant === "button") {
-    const { buttonType = "button", onClick } = props;
+    const { buttonType = "button", onClick, disabled = false } = props;
     return (
       <button
         type={buttonType}
         onClick={onClick}
+        disabled={disabled}
         className={cn(baseClass, className)}>
         {content}
       </button>
