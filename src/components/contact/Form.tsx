@@ -17,18 +17,21 @@ const detailsFields: InputFieldProps[] = [
     label: "Name",
     name: "name",
     autoComplete: "name",
+    required: true,
   },
   {
     label: "Email",
     name: "email",
     inputType: "email",
     autoComplete: "email",
+    required: true,
   },
   {
     label: "Message",
     name: "message",
     isTextarea: true,
     maxLength: 500,
+    required: true,
   },
 ];
 
