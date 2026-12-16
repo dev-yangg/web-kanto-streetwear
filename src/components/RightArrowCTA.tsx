@@ -3,26 +3,34 @@ import { BsArrowRight } from "react-icons/bs";
 import React from "react";
 import { cn } from "../lib/tw-merge-config";
 
-type Props = { ctaLabel: string; className?: string } & (
-  | { isButton?: false; to: string; onClick?: never; buttonType?: never }
-  | {
-      isButton: true;
-      buttonType?: "button" | "submit";
-      onClick?: () => void;
-      to?: never;
-    }
-);
+type BaseProps = { ctaLabel: string; className?: string };
+
+// default when variant is omitted
+type InternalLink = {
+  variant?: "internal";
+  to: string;
+};
+
+type ExternalLink = {
+  variant: "external";
+  to: string;
+  openInNewTab?: boolean;
+};
+
+type ButtonCTA = {
+  variant: "button";
+  buttonType?: "button" | "submit";
+  onClick?: () => void;
+};
+
+type Props = BaseProps & (InternalLink | ExternalLink | ButtonCTA);
 
 const baseClass = "cursor-pointer flex gap-x-1.5 items-center text-small group";
 
-export default function RightArrowCTA({
-  ctaLabel,
-  isButton,
-  to,
-  onClick,
-  buttonType = "button",
-  className,
-}: Props) {
+export default function RightArrowCTA(props: Props) {
+  const { ctaLabel, className } = props;
+
+  // content inside button/link component
   const content = (
     <>
       <span className="group-hover:translate-x-0.5 transition-transform duration-100 ease-in-out">
@@ -32,7 +40,9 @@ export default function RightArrowCTA({
     </>
   );
 
-  if (isButton) {
+  // button wrapper component
+  if (props.variant === "button") {
+    const { buttonType = "button", onClick } = props;
     return (
       <button
         type={buttonType}
@@ -40,6 +50,22 @@ export default function RightArrowCTA({
         className={cn(baseClass, className)}>
         {content}
       </button>
+    );
+  }
+
+  // Link wrapper components
+  const { to } = props;
+
+  if (props.variant === "external") {
+    const { openInNewTab } = props;
+    return (
+      <a
+        href={to}
+        // conditionally adding attributes (I just wanted a clean markup)
+        {...(openInNewTab && { target: "_blank", rel: "noopener noreferrer" })}
+        className={cn(baseClass, className)}>
+        {content}
+      </a>
     );
   }
 

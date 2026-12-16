@@ -51,7 +51,7 @@ export default function AppFooter() {
                 className="shrink border border-subtle/55 focus-within:border-subtle flex-2 p-3"
               />
               <RightArrowCTA
-                isButton
+                variant="button"
                 buttonType="submit"
                 ctaLabel="Subscribe"
                 className="bg-accent text-small text-foreground font-bold uppercase px-8 py-3"
