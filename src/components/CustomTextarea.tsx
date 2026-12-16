@@ -7,7 +7,7 @@ export default function CustomTextarea({
   label,
   maxLength,
   className,
-  required = true,
+  required = false,
 }: InputFieldProps) {
   const [count, setCount] = useState(0);
   return (

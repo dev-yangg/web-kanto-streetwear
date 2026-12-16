@@ -11,12 +11,16 @@ export type AutoComplete =
 
 export type InputFieldProps = {
   label: string;
+  hideLabel?: boolean;
   name: string;
   inputType?: HTMLInputTypeAttribute;
   isTextarea?: boolean;
   autoComplete?: AutoComplete;
   maxLength?: number;
   className?: string;
+  placeholder?: string;
+  required?: boolean;
+  pattern?: string;
 };
 
 export type Address = {
