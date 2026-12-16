@@ -7,6 +7,7 @@ export default function CustomTextarea({
   label,
   maxLength,
   className,
+  required = true,
 }: InputFieldProps) {
   const [count, setCount] = useState(0);
   return (
@@ -28,6 +29,7 @@ export default function CustomTextarea({
         rows={3}
         placeholder=" "
         maxLength={maxLength}
+        required={required}
         onChange={(e) => setCount(e.target.value.length)}
       />
     </div>
