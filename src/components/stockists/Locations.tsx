@@ -61,7 +61,7 @@ const LocationCard = ({ storeName, storeType, address }: LocationCardProps) => {
         <span>{street}</span>
       </address>
       <RightArrowCTA
-        className="lg:mx-4 md:row-start-2"
+        className="lg:mx-4 md:row-start-2 hover:font-bold transition-[font-weight] duration-175 ease-in [&_svg]:transition-[stroke-width_transform] [&_svg]:duration-250 [&_svg]:ease-in hover:[&_svg]:stroke-[0.5]"
         variant="external"
         ctaLabel="Directions"
         to={mapHref}
