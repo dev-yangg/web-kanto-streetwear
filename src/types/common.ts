@@ -1,11 +1,20 @@
 import { HTMLInputTypeAttribute } from "react";
 
+export type AutoComplete =
+  | "name"
+  | "email"
+  | "tel"
+  | "organization"
+  | "address-level2"
+  | "postal-code"
+  | "off";
+
 export type InputFieldProps = {
   label: string;
   name: string;
   inputType?: HTMLInputTypeAttribute;
   isTextarea?: boolean;
-  autoComplete?: string;
+  autoComplete?: AutoComplete;
   maxLength?: number;
   className?: string;
 };
